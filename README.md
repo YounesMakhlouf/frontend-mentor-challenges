@@ -4,7 +4,7 @@ A collection of [Frontend Mentor](https://www.frontendmentor.io/) challenge solu
 
 ## Projects
 
-Ordered roughly by complexity — the early ones are static layouts, the later ones add tooling, JavaScript, and state.
+Ordered roughly by complexity. The early ones are static layouts, the later ones add tooling, JavaScript, and state.
 
 | # | Challenge | Tech | Notes |
 |---|-----------|------|-------|
@@ -12,7 +12,7 @@ Ordered roughly by complexity — the early ones are static layouts, the later o
 | 2 | [product-preview-card-component](./product-preview-card-component) | HTML, CSS | Flexbox + CSS Grid, responsive image swap |
 | 3 | [nft-preview-card-component](./nft-preview-card-component) | HTML, Tailwind CSS | First project with a Tailwind build pipeline |
 | 4 | [results-summary-component](./results-summary-component) | HTML, CSS, JS | Fetches category data from JSON and renders it dynamically |
-| 5 | [interactive-rating-component](./interactive-rating-component) | HTML, Tailwind, JS | Stateful — select a rating, submit, switch to thank-you view |
+| 5 | [interactive-rating-component](./interactive-rating-component) | HTML, Tailwind, JS | Stateful: select a rating, submit, switch to thank-you view |
 
 ## Running a project locally
 
@@ -28,13 +28,9 @@ npm run dev      # watches src/input.css and writes dist/output.css
 
 Then open `index.html` in another terminal/window.
 
-## Why one repo
-
-These were originally five separate repos. They're all small front-end exercises with the same shape — single component, no backend, finished in a day or two — so collecting them in one place makes them easier to browse and easier to compare side-by-side. The original repos are kept in archived form for commit history.
-
 ## About Frontend Mentor
 
-[Frontend Mentor](https://www.frontendmentor.io/) provides design specs (Figma + assets) and lets you build the implementation yourself. Useful for practicing the bits that tutorials skip — translating a designer's spacing, matching typography precisely, getting the responsive breakpoints right.
+[Frontend Mentor](https://www.frontendmentor.io/) provides design specs (Figma + assets) and lets you build the implementation yourself. Useful for practicing the bits that tutorials skip: translating a designer's spacing, matching typography precisely, getting the responsive breakpoints right.
 
 ## Author
 
